@@ -1,0 +1,10 @@
+.btn {
+    padding: 15px;
+    background-color: #5E4AE3;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
