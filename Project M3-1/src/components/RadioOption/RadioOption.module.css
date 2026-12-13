@@ -3,3 +3,8 @@
     padding: 34px 16px;
     border-radius: 10px;
 }
+.radioBtn > label > img {
+    height: 16px;
+    width: 48px;
+    object-fit: cover;
+}

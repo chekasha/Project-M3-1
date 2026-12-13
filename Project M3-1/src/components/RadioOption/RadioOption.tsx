@@ -1,12 +1,21 @@
 
-import React from 'react'
+import React, { type ReactNode } from 'react'
 import s from './RadioOption.module.css'
 
 interface Props {
     name: string,
     checked: boolean,
     value: string,
-    label: string
+    label: string,
+    logoSrc: {
+        firstLogo: string,
+        secondLogo?: string
+    }
+    logoAlt: {
+        firstLogo: string,
+        secondLogo?: string
+    }
+    children?: ReactNode
 }
 
 export default function RadioOption({ name, checked, value, label }: Props) {
@@ -56,6 +65,7 @@ export default function PaymentForm() {
             label='Bitcoin' 
             checked={paymentMethod === 'bitcoin'}
             onChange={setPaymentMethod}
+            
 
         />
     </form>
